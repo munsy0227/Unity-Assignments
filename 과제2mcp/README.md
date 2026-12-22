@@ -67,7 +67,11 @@
 
 검증용 플레이어에서 Unity Input System의 가상 키보드를 사용했다. 음량을 0으로 두고 조작법, 점프와 공격의 동시 입력, 일시 정지, 타이틀에서 이어하기, 보스별 사망과 재도전, 엔딩 후 진행 기록 삭제까지 검사했다. 두 환경 모두 60Hz 기준 39,842프레임으로 게임 안에서 약 11분 4초가 걸렸다. 이 경로에는 보스에게 한 번씩 일부러 패배하는 시간이 포함된다.
 
+창 전환 처리는 별도 복사본에서 검사했다. A·D·←·→ 각각을 누르고 이동하다가 Unity의 `OnApplicationFocus(false)`를 호출하고 가상 키보드 상태를 초기화했다. Linux와 Wine에서 모두 일시 정지 중에는 게임 시간이 멈췄다. 포커스 복귀 뒤 Esc로 재개하자 캐릭터가 정상적으로 감속해 멈췄다. 운영체제에서 직접 창을 전환하는 동작은 검사하지 않았다.
+
 검증을 재현하려면 [BellBuild](Assets/Bell/Editor/BellBuild.cs)의 `VerifyLinux` 또는 `VerifyWindows`를 Unity의 `-executeMethod`로 호출한다. 검증용 실행 파일에 `-bell-rehearse <기록 폴더> -bell-keys`를 전달하면 [키보드 검사](Assets/Bell/Scripts/KeyboardTrial.cs)가 시작된다. `-bell-keys`를 빼면 자동 진행 중 실제 화면을 캡처한다. 검증용 저장 키는 일반 게임과 분리했고, 배포용 빌드에서는 이 조작 코드가 빠진다.
+
+종료할 때 일부 실행 로그에 `GarbageCollector disposing of ComputeBuffer` 경고가 한 건 남았다. 같은 Unity 버전과 패키지 설정에서 게임 스크립트를 모두 제외하고 기본 `SampleScene`만 빌드한 Linux 실행판에서도 재현됐다. 정확한 발생 원인은 확인하지 못했다. 두 플랫폼의 완주 검사에서는 엔딩에 도달하고 입력 시스템이 종료된 다음에 이 경고가 기록됐다.
 
 ## 자료 출처
 
