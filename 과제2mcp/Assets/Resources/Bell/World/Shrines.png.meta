@@ -1,0 +1,1573 @@
+fileFormatVersion: 2
+guid: 18ab32cfd8c3488edb16b21fac1b1342
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 337982828166298904
+    second: Shrines_0
+  - first:
+      213: -4249010127204476996
+    second: Shrines_1
+  - first:
+      213: -9020263520204269724
+    second: Shrines_2
+  - first:
+      213: 5796186551293240492
+    second: Shrines_3
+  - first:
+      213: 6973305476332721022
+    second: Shrines_4
+  - first:
+      213: -486556210072734671
+    second: Shrines_5
+  - first:
+      213: -6736100314678324233
+    second: Shrines_6
+  - first:
+      213: -703503813668167707
+    second: Shrines_7
+  - first:
+      213: -2885759791042322763
+    second: Shrines_8
+  - first:
+      213: -7223794631401524425
+    second: Shrines_9
+  - first:
+      213: -3165586692541086954
+    second: Shrines_10
+  - first:
+      213: 2855895754506246045
+    second: Shrines_11
+  - first:
+      213: -1999361458188908253
+    second: Shrines_12
+  - first:
+      213: 8989282996932793280
+    second: Shrines_13
+  - first:
+      213: -6522189424865950829
+    second: Shrines_14
+  - first:
+      213: 9051768216196724073
+    second: Shrines_15
+  - first:
+      213: 4918052147249225659
+    second: Shrines_16
+  - first:
+      213: -7726877327617351943
+    second: Shrines_17
+  - first:
+      213: 8941536600077846788
+    second: Shrines_18
+  - first:
+      213: -3663821590147779898
+    second: Shrines_19
+  - first:
+      213: -2990132911867541355
+    second: Shrines_20
+  - first:
+      213: 447096754432425580
+    second: Shrines_21
+  - first:
+      213: 2034077418868822203
+    second: Shrines_22
+  - first:
+      213: -1707014607592235288
+    second: Shrines_23
+  - first:
+      213: -677089914032086268
+    second: Shrines_24
+  - first:
+      213: 2500832656874177499
+    second: Shrines_25
+  - first:
+      213: 4949438160924968937
+    second: Shrines_26
+  - first:
+      213: 3080350069710680955
+    second: Shrines_27
+  - first:
+      213: -7298740752091671243
+    second: Shrines_28
+  - first:
+      213: 8624800610967002113
+    second: Shrines_29
+  - first:
+      213: 7936422127874946127
+    second: Shrines_30
+  - first:
+      213: 7195082339832057733
+    second: Shrines_31
+  - first:
+      213: 3834352764943524946
+    second: Shrines_32
+  - first:
+      213: 132383042353355591
+    second: Shrines_33
+  - first:
+      213: -8315423403745328422
+    second: Shrines_34
+  - first:
+      213: 3885113152547506502
+    second: Shrines_35
+  - first:
+      213: 3304622409029954077
+    second: Shrines_36
+  - first:
+      213: -2568004143463939139
+    second: Shrines_37
+  - first:
+      213: -2287830591744786285
+    second: Shrines_38
+  - first:
+      213: 4142522692072008176
+    second: Shrines_39
+  - first:
+      213: -4551511984589776478
+    second: Shrines_40
+  - first:
+      213: -4182635000163458988
+    second: Shrines_41
+  - first:
+      213: -9052921882964448486
+    second: Shrines_42
+  - first:
+      213: -8505408202435411133
+    second: Shrines_43
+  - first:
+      213: -4975490036639658289
+    second: Shrines_44
+  - first:
+      213: 444036908389224619
+    second: Shrines_45
+  - first:
+      213: 6675587060028728699
+    second: Shrines_46
+  - first:
+      213: 1466962515771159913
+    second: Shrines_47
+  - first:
+      213: -6963349352609890094
+    second: Shrines_48
+  - first:
+      213: 7382676307358817641
+    second: Shrines_49
+  - first:
+      213: -6482026760248487335
+    second: Shrines_50
+  - first:
+      213: 684253839483258446
+    second: Shrines_51
+  - first:
+      213: 3272004555310109370
+    second: Shrines_52
+  - first:
+      213: -6215645728510624980
+    second: Shrines_53
+  - first:
+      213: -5107147428459429121
+    second: Shrines_54
+  - first:
+      213: 6722584590771062685
+    second: Shrines_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shrines_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 562
+        width: 96
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81db80d6791c0b400800000000000000
+      internalID: 337982828166298904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_1
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 0
+        width: 631
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb790f03dcb7805c0800000000000000
+      internalID: -4249010127204476996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_2
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 520
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4675fc9ae1691d280800000000000000
+      internalID: -9020263520204269724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_3
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 0
+        width: 329
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4eab975f0307050800000000000000
+      internalID: 5796186551293240492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_4
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 0
+        width: 567
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e731913726826c060800000000000000
+      internalID: 6973305476332721022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_5
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 690
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134ba5f64b76f39f0800000000000000
+      internalID: -486556210072734671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_6
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 663
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3933404709482a0800000000000000
+      internalID: -6736100314678324233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_7
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 678
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef1d204207ac36f0800000000000000
+      internalID: -703503813668167707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_8
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 665
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be11db62c8b3f7d0800000000000000
+      internalID: -2885759791042322763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_9
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 614
+        width: 74
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73330f85e0defbb90800000000000000
+      internalID: -7223794631401524425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 393
+        width: 33
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6138265dca39114d0800000000000000
+      internalID: -3165586692541086954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 596
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9714eabe0e22a720800000000000000
+      internalID: 2855895754506246045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_12
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 583
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3290b0bc857d044e0800000000000000
+      internalID: -1999361458188908253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_13
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 574
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c353a9224950cc70800000000000000
+      internalID: 8989282996932793280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_14
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 586
+        width: 66
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3934e0d26478c75a0800000000000000
+      internalID: -6522189424865950829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_15
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 401
+        width: 56
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965b39bfb375e9d70800000000000000
+      internalID: 9051768216196724073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_16
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 562
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf13a7fe5e604440800000000000000
+      internalID: 4918052147249225659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_17
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 506
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe1950620e94c490800000000000000
+      internalID: -7726877327617351943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_18
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 465
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4094bc9d928b61c70800000000000000
+      internalID: 8941536600077846788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_19
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 474
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2b5deecad772dc0800000000000000
+      internalID: -3663821590147779898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_20
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 439
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5984ee485f9e086d0800000000000000
+      internalID: -2990132911867541355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_21
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 439
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ebc2c1128643600800000000000000
+      internalID: 447096754432425580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_22
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 425
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0d15da2ae7a3c10800000000000000
+      internalID: 2034077418868822203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_23
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 417
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eedf0032477f48e0800000000000000
+      internalID: -1707014607592235288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_24
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 359
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4032e118f4e7a96f0800000000000000
+      internalID: -677089914032086268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_25
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 375
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd38eab2d0eb4b220800000000000000
+      internalID: 2500832656874177499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_26
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 371
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e702bbb8cfefa440800000000000000
+      internalID: 4949438160924968937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_27
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 291
+        width: 47
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7374f8611a9fba20800000000000000
+      internalID: 3080350069710680955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_28
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 337
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53598e3d4f9a5ba90800000000000000
+      internalID: -7298740752091671243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_29
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 282
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c9243a57271b770800000000000000
+      internalID: 8624800610967002113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_30
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 213
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44398750e5d32e60800000000000000
+      internalID: 7936422127874946127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_31
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 232
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f406354411ad360800000000000000
+      internalID: 7195082339832057733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_32
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 266
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254eef1468b563530800000000000000
+      internalID: 3834352764943524946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_33
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 263
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bd1c5fca156d100800000000000000
+      internalID: 132383042353355591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad24ac6a87ea99c80800000000000000
+      internalID: -8315423403745328422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_35
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 215
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649cac9f3d1bae530800000000000000
+      internalID: 3885113152547506502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_36
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 208
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1aa60782906cdd20800000000000000
+      internalID: 3304622409029954077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_37
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 202
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3c91f56dd9c5cd0800000000000000
+      internalID: -2568004143463939139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_38
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 238
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390c7c0c23eff30e0800000000000000
+      internalID: -2287830591744786285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_39
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 184
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f962feb0723d7930800000000000000
+      internalID: 4142522692072008176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_40
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 172
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9d79707f7c5d0c0800000000000000
+      internalID: -4551511984589776478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_41
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 176
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450242eb0ab44f5c0800000000000000
+      internalID: -4182635000163458988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_42
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 83
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b2b8a038f8d5280800000000000000
+      internalID: -9052921882964448486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_43
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 176
+        width: 42
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343c420bd48b6f980800000000000000
+      internalID: -8505408202435411133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_44
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 147
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce09964c2283fab0800000000000000
+      internalID: -4975490036639658289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_45
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 162
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0d3bf2739892600800000000000000
+      internalID: 444036908389224619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_46
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 120
+        width: 58
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75e434ff0374ac50800000000000000
+      internalID: 6675587060028728699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_47
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 79
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9657a53c2a2bb5410800000000000000
+      internalID: 1466962515771159913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_48
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0cdbe38a63d5f90800000000000000
+      internalID: -6963349352609890094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_49
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 82
+        width: 56
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d90d78cf8847660800000000000000
+      internalID: 7382676307358817641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_50
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 65
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95210da31073b06a0800000000000000
+      internalID: -6482026760248487335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_51
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 47
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46c89edd35fe7900800000000000000
+      internalID: 684253839483258446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_52
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab218b6aece786d20800000000000000
+      internalID: 3272004555310109370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_53
+      rect:
+        serializedVersion: 2
+        x: 2077
+        y: 31
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b337e44279db9a0800000000000000
+      internalID: -6215645728510624980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_54
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2402ff874cf19b0800000000000000
+      internalID: -5107147428459429121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrines_55
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 14
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d978c69411b6b4d50800000000000000
+      internalID: 6722584590771062685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shrines_0: 337982828166298904
+      Shrines_1: -4249010127204476996
+      Shrines_10: -3165586692541086954
+      Shrines_11: 2855895754506246045
+      Shrines_12: -1999361458188908253
+      Shrines_13: 8989282996932793280
+      Shrines_14: -6522189424865950829
+      Shrines_15: 9051768216196724073
+      Shrines_16: 4918052147249225659
+      Shrines_17: -7726877327617351943
+      Shrines_18: 8941536600077846788
+      Shrines_19: -3663821590147779898
+      Shrines_2: -9020263520204269724
+      Shrines_20: -2990132911867541355
+      Shrines_21: 447096754432425580
+      Shrines_22: 2034077418868822203
+      Shrines_23: -1707014607592235288
+      Shrines_24: -677089914032086268
+      Shrines_25: 2500832656874177499
+      Shrines_26: 4949438160924968937
+      Shrines_27: 3080350069710680955
+      Shrines_28: -7298740752091671243
+      Shrines_29: 8624800610967002113
+      Shrines_3: 5796186551293240492
+      Shrines_30: 7936422127874946127
+      Shrines_31: 7195082339832057733
+      Shrines_32: 3834352764943524946
+      Shrines_33: 132383042353355591
+      Shrines_34: -8315423403745328422
+      Shrines_35: 3885113152547506502
+      Shrines_36: 3304622409029954077
+      Shrines_37: -2568004143463939139
+      Shrines_38: -2287830591744786285
+      Shrines_39: 4142522692072008176
+      Shrines_4: 6973305476332721022
+      Shrines_40: -4551511984589776478
+      Shrines_41: -4182635000163458988
+      Shrines_42: -9052921882964448486
+      Shrines_43: -8505408202435411133
+      Shrines_44: -4975490036639658289
+      Shrines_45: 444036908389224619
+      Shrines_46: 6675587060028728699
+      Shrines_47: 1466962515771159913
+      Shrines_48: -6963349352609890094
+      Shrines_49: 7382676307358817641
+      Shrines_5: -486556210072734671
+      Shrines_50: -6482026760248487335
+      Shrines_51: 684253839483258446
+      Shrines_52: 3272004555310109370
+      Shrines_53: -6215645728510624980
+      Shrines_54: -5107147428459429121
+      Shrines_55: 6722584590771062685
+      Shrines_6: -6736100314678324233
+      Shrines_7: -703503813668167707
+      Shrines_8: -2885759791042322763
+      Shrines_9: -7223794631401524425
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

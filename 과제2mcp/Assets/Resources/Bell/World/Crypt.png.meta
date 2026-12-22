@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 4533ceda34cd59670b0c7619b0e358ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4181013020818035051
+    second: Crypt_0
+  - first:
+      213: -2065767340165080475
+    second: Crypt_1
+  - first:
+      213: -3983462694807015567
+    second: Crypt_2
+  - first:
+      213: 6289206823535069347
+    second: Crypt_3
+  - first:
+      213: 4174593119733629490
+    second: Crypt_4
+  - first:
+      213: 2390834087953159521
+    second: Crypt_5
+  - first:
+      213: -5759380238161775397
+    second: Crypt_6
+  - first:
+      213: 5442726741024389293
+    second: Crypt_7
+  - first:
+      213: -7062761519315349651
+    second: Crypt_8
+  - first:
+      213: 1907762081531202637
+    second: Crypt_9
+  - first:
+      213: -3708231767408248351
+    second: Crypt_10
+  - first:
+      213: 8577868234508885212
+    second: Crypt_11
+  - first:
+      213: 5433253248397039216
+    second: Crypt_12
+  - first:
+      213: 6385981986413823742
+    second: Crypt_13
+  - first:
+      213: -5088797108490871264
+    second: Crypt_14
+  - first:
+      213: 4139169450393621668
+    second: Crypt_15
+  - first:
+      213: 7346813952157523897
+    second: Crypt_16
+  - first:
+      213: -3118594317754696087
+    second: Crypt_17
+  - first:
+      213: 7767880584205032371
+    second: Crypt_18
+  - first:
+      213: 4291619508187684801
+    second: Crypt_19
+  - first:
+      213: 3041867862216268623
+    second: Crypt_20
+  - first:
+      213: -3207777362572991325
+    second: Crypt_21
+  - first:
+      213: -1390888616448364558
+    second: Crypt_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crypt_0
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 791
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eabdc3fce0af5c0800000000000000
+      internalID: -4181013020818035051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_1
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 766
+        width: 71
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a5bdc8c8be453e0800000000000000
+      internalID: -2065767340165080475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_2
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 774
+        width: 194
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fe10cc8c5e7b8c0800000000000000
+      internalID: -3983462694807015567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_3
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 731
+        width: 75
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a845cbc840c74750800000000000000
+      internalID: 6289206823535069347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_4
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 805
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232438f03522fe930800000000000000
+      internalID: 4174593119733629490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_5
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 795
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165d7519fe2fd2120800000000000000
+      internalID: 2390834087953159521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_6
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 729
+        width: 47
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd476f910329210b0800000000000000
+      internalID: -5759380238161775397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_7
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 723
+        width: 210
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da837485223788b40800000000000000
+      internalID: 5442726741024389293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_8
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 723
+        width: 251
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f09eb71d70cfd90800000000000000
+      internalID: -7062761519315349651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_9
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 723
+        width: 338
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c80a1618bb97a10800000000000000
+      internalID: 1907762081531202637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_10
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 762
+        width: 130
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9ffc6cad6b98cc0800000000000000
+      internalID: -3708231767408248351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_11
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 780
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc520836b5ba0770800000000000000
+      internalID: 8577868234508885212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_12
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 735
+        width: 75
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0765175fa0bc66b40800000000000000
+      internalID: 5433253248397039216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_13
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 786
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef64d3248c09f9850800000000000000
+      internalID: 6385981986413823742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_14
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 731
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02edd5ecdf5f069b0800000000000000
+      internalID: -5088797108490871264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_15
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 772
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a45cd35fa8417930800000000000000
+      internalID: 4139169450393621668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_16
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 764
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf9b394d5025f560800000000000000
+      internalID: 7346813952157523897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_17
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 755
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96efda3bdf688b4d0800000000000000
+      internalID: -3118594317754696087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_18
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 701
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbd13f3c3e0dcb60800000000000000
+      internalID: 7767880584205032371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_19
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 729
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfd9a86435ee8b30800000000000000
+      internalID: 4291619508187684801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_20
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 0
+        width: 1837
+        height: 726
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bd31544b2e63a20800000000000000
+      internalID: 3041867862216268623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_21
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 701
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a42c49fb7fab73d0800000000000000
+      internalID: -3207777362572991325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crypt_22
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 706
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffe57e2c2292bce0800000000000000
+      internalID: -1390888616448364558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crypt_0: -4181013020818035051
+      Crypt_1: -2065767340165080475
+      Crypt_10: -3708231767408248351
+      Crypt_11: 8577868234508885212
+      Crypt_12: 5433253248397039216
+      Crypt_13: 6385981986413823742
+      Crypt_14: -5088797108490871264
+      Crypt_15: 4139169450393621668
+      Crypt_16: 7346813952157523897
+      Crypt_17: -3118594317754696087
+      Crypt_18: 7767880584205032371
+      Crypt_19: 4291619508187684801
+      Crypt_2: -3983462694807015567
+      Crypt_20: 3041867862216268623
+      Crypt_21: -3207777362572991325
+      Crypt_22: -1390888616448364558
+      Crypt_3: 6289206823535069347
+      Crypt_4: 4174593119733629490
+      Crypt_5: 2390834087953159521
+      Crypt_6: -5759380238161775397
+      Crypt_7: 5442726741024389293
+      Crypt_8: -7062761519315349651
+      Crypt_9: 1907762081531202637
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
