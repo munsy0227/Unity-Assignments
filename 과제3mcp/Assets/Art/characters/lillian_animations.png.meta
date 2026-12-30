@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: 991e237ead17cca89b4356b59178b60c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -109445518798312833
+    second: lillian_animations_0
+  - first:
+      213: -9220352112900101676
+    second: lillian_animations_1
+  - first:
+      213: 7816052392467115411
+    second: lillian_animations_2
+  - first:
+      213: 2807471957579448360
+    second: lillian_animations_3
+  - first:
+      213: 1937643058347880340
+    second: lillian_animations_4
+  - first:
+      213: -8973170524714524313
+    second: lillian_animations_5
+  - first:
+      213: 7208644413380693248
+    second: lillian_animations_6
+  - first:
+      213: 104909323120342097
+    second: lillian_animations_7
+  - first:
+      213: -249230713517664322
+    second: lillian_animations_8
+  - first:
+      213: 3844057863962009494
+    second: lillian_animations_9
+  - first:
+      213: -3399012702577857663
+    second: lillian_animations_10
+  - first:
+      213: 4161301454304310514
+    second: lillian_animations_11
+  - first:
+      213: 3023000120895714421
+    second: lillian_animations_12
+  - first:
+      213: 9154087500554748878
+    second: lillian_animations_13
+  - first:
+      213: -3578662916633541329
+    second: lillian_animations_14
+  - first:
+      213: -3845167079261286196
+    second: lillian_animations_15
+  - first:
+      213: 5388216374290916335
+    second: lillian_animations_16
+  - first:
+      213: -4906446532822777435
+    second: lillian_animations_17
+  - first:
+      213: -5945465225749481236
+    second: lillian_animations_18
+  - first:
+      213: 6076761871641710487
+    second: lillian_animations_19
+  - first:
+      213: 8320310528367188897
+    second: lillian_animations_20
+  - first:
+      213: -5079947763985185129
+    second: lillian_animations_21
+  - first:
+      213: -2963714087028015922
+    second: lillian_animations_22
+  - first:
+      213: -7128577695057018831
+    second: lillian_animations_23
+  - first:
+      213: -5268185980342523995
+    second: lillian_animations_24
+  - first:
+      213: 7873838814285663139
+    second: lillian_animations_25
+  - first:
+      213: 2642573934037498757
+    second: lillian_animations_26
+  - first:
+      213: 176713055784994228
+    second: lillian_animations_27
+  - first:
+      213: -3494655788995318026
+    second: lillian_animations_28
+  - first:
+      213: 3419406165144768202
+    second: lillian_animations_29
+  - first:
+      213: 6532997934396745542
+    second: lillian_animations_30
+  - first:
+      213: -272808794566424842
+    second: lillian_animations_31
+  - first:
+      213: 7041344331278142989
+    second: lillian_animations_32
+  - first:
+      213: -4583626444108679097
+    second: lillian_animations_33
+  - first:
+      213: 1998784205504409089
+    second: lillian_animations_34
+  - first:
+      213: -7500957912638774055
+    second: lillian_animations_35
+  - first:
+      213: -6708707114956667216
+    second: lillian_animations_36
+  - first:
+      213: -672861043304666460
+    second: lillian_animations_37
+  - first:
+      213: 5404586518756589673
+    second: lillian_animations_38
+  - first:
+      213: -5122698342654014788
+    second: lillian_animations_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lillian_animations_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 513
+        width: 35
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7aa4c961eb2b7ef0800000000000000
+      internalID: -109445518798312833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_1
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 513
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d92196da9aba0080800000000000000
+      internalID: -9220352112900101676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_2
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 513
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d28de5d32387c60800000000000000
+      internalID: 7816052392467115411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_3
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 513
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820c46ceed426f620800000000000000
+      internalID: 2807471957579448360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_4
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 449
+        width: 35
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fa3527814e3ea10800000000000000
+      internalID: 1937643058347880340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 449
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761a26d13f4e87380800000000000000
+      internalID: -8973170524714524313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_6
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 449
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d09a3a6ef3a0460800000000000000
+      internalID: 7208644413380693248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_7
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 449
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154f63a3976b47100800000000000000
+      internalID: 104909323120342097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 385
+        width: 35
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb799ad8cfd8a8cf0800000000000000
+      internalID: -249230713517664322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_9
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 385
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f9085b246d85530800000000000000
+      internalID: 3844057863962009494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_10
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 385
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b6ecba4f744d0d0800000000000000
+      internalID: -3399012702577857663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_11
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 385
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4ff1b00a9efb930800000000000000
+      internalID: 4161301454304310514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_12
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 321
+        width: 35
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574b3f9e79ad3f920800000000000000
+      internalID: 3023000120895714421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_13
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 321
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3c861d41ad90f70800000000000000
+      internalID: 9154087500554748878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_14
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 371
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25c133b909065ec0800000000000000
+      internalID: -3578662916633541329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_15
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 321
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0da9af9e833aac0800000000000000
+      internalID: -3845167079261286196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_16
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 375
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3ad829e3ac6ca40800000000000000
+      internalID: 5388216374290916335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_17
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 321
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1c6a5bfdcc8ebb0800000000000000
+      internalID: -4906446532822777435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_18
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 358
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8b3caa0e67d7da0800000000000000
+      internalID: -5945465225749481236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_19
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 356
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f87d7e9bef45450800000000000000
+      internalID: 6076761871641710487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_20
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 342
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abd448b75ea77370800000000000000
+      internalID: 8320310528367188897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_21
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 338
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7968f126c666089b0800000000000000
+      internalID: -5079947763985185129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_22
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 257
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eccbfd28db5ced6d0800000000000000
+      internalID: -2963714087028015922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_23
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 257
+        width: 34
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1308a5cea54321d90800000000000000
+      internalID: -7128577695057018831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_24
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 257
+        width: 35
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7adfe43c4a3e6b0800000000000000
+      internalID: -5268185980342523995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_25
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 257
+        width: 34
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab0e282fae754d60800000000000000
+      internalID: 7873838814285663139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_26
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 193
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bf207fdfe4ca420800000000000000
+      internalID: 2642573934037498757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_27
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 193
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b50d35869fc37200800000000000000
+      internalID: 176713055784994228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_28
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 193
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6feebac431d708fc0800000000000000
+      internalID: -3494655788995318026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_29
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 193
+        width: 35
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace0c385acb247f20800000000000000
+      internalID: 3419406165144768202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_30
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 129
+        width: 35
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647241e020fd9aa50800000000000000
+      internalID: 6532997934396745542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_31
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 129
+        width: 35
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f60444c8d9c63cf0800000000000000
+      internalID: -272808794566424842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_32
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 129
+        width: 35
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e4b07dc51e7b160800000000000000
+      internalID: 7041344331278142989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_33
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 129
+        width: 35
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748b0dfb800b360c0800000000000000
+      internalID: -4583626444108679097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_34
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 65
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e60c715ab1dbb10800000000000000
+      internalID: 1998784205504409089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_35
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 65
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4a20e258e37e790800000000000000
+      internalID: -7500957912638774055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_36
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 65
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b64fd65c62e5e2a0800000000000000
+      internalID: -6708707114956667216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_37
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1
+        width: 35
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa60a2327489a6f0800000000000000
+      internalID: -672861043304666460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_38
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9600a58ddc2f00b40800000000000000
+      internalID: 5404586518756589673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lillian_animations_39
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba00a2aff488e8b0800000000000000
+      internalID: -5122698342654014788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lillian_animations_0: -109445518798312833
+      lillian_animations_1: -9220352112900101676
+      lillian_animations_10: -3399012702577857663
+      lillian_animations_11: 4161301454304310514
+      lillian_animations_12: 3023000120895714421
+      lillian_animations_13: 9154087500554748878
+      lillian_animations_14: -3578662916633541329
+      lillian_animations_15: -3845167079261286196
+      lillian_animations_16: 5388216374290916335
+      lillian_animations_17: -4906446532822777435
+      lillian_animations_18: -5945465225749481236
+      lillian_animations_19: 6076761871641710487
+      lillian_animations_2: 7816052392467115411
+      lillian_animations_20: 8320310528367188897
+      lillian_animations_21: -5079947763985185129
+      lillian_animations_22: -2963714087028015922
+      lillian_animations_23: -7128577695057018831
+      lillian_animations_24: -5268185980342523995
+      lillian_animations_25: 7873838814285663139
+      lillian_animations_26: 2642573934037498757
+      lillian_animations_27: 176713055784994228
+      lillian_animations_28: -3494655788995318026
+      lillian_animations_29: 3419406165144768202
+      lillian_animations_3: 2807471957579448360
+      lillian_animations_30: 6532997934396745542
+      lillian_animations_31: -272808794566424842
+      lillian_animations_32: 7041344331278142989
+      lillian_animations_33: -4583626444108679097
+      lillian_animations_34: 1998784205504409089
+      lillian_animations_35: -7500957912638774055
+      lillian_animations_36: -6708707114956667216
+      lillian_animations_37: -672861043304666460
+      lillian_animations_38: 5404586518756589673
+      lillian_animations_39: -5122698342654014788
+      lillian_animations_4: 1937643058347880340
+      lillian_animations_5: -8973170524714524313
+      lillian_animations_6: 7208644413380693248
+      lillian_animations_7: 104909323120342097
+      lillian_animations_8: -249230713517664322
+      lillian_animations_9: 3844057863962009494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,8 @@
+{
+    "name": "RebornBoss",
+    "rootNamespace": "RebornBoss",
+    "references": [
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ]
+}

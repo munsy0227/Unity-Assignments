@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: 730621e0abfceeb169c9e9521252cba7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -318936776547214456
+    second: leon_animations_0
+  - first:
+      213: 8265243240212360429
+    second: leon_animations_1
+  - first:
+      213: 2890232975585031037
+    second: leon_animations_2
+  - first:
+      213: 8690843651620002598
+    second: leon_animations_3
+  - first:
+      213: 639180402771563854
+    second: leon_animations_4
+  - first:
+      213: 4771558647557500347
+    second: leon_animations_5
+  - first:
+      213: 2388267846491766328
+    second: leon_animations_6
+  - first:
+      213: 258354321386862696
+    second: leon_animations_7
+  - first:
+      213: -7408812223258154554
+    second: leon_animations_8
+  - first:
+      213: 1906540835209303358
+    second: leon_animations_9
+  - first:
+      213: -8906082569716777389
+    second: leon_animations_10
+  - first:
+      213: 4641370768852388999
+    second: leon_animations_11
+  - first:
+      213: 7610768055113037825
+    second: leon_animations_12
+  - first:
+      213: -3546161863356105281
+    second: leon_animations_13
+  - first:
+      213: -765652317229200098
+    second: leon_animations_14
+  - first:
+      213: -7572925476781105441
+    second: leon_animations_15
+  - first:
+      213: 7919784043499040332
+    second: leon_animations_16
+  - first:
+      213: -5584315190888546401
+    second: leon_animations_17
+  - first:
+      213: -1716399982609886405
+    second: leon_animations_18
+  - first:
+      213: -5253107125475956421
+    second: leon_animations_19
+  - first:
+      213: 1199044221419540899
+    second: leon_animations_20
+  - first:
+      213: -8158973088554813934
+    second: leon_animations_21
+  - first:
+      213: 5942792132533191783
+    second: leon_animations_22
+  - first:
+      213: 4881662040324266516
+    second: leon_animations_23
+  - first:
+      213: 58532218979917980
+    second: leon_animations_24
+  - first:
+      213: -9060432802467289905
+    second: leon_animations_25
+  - first:
+      213: 4008511600958237792
+    second: leon_animations_26
+  - first:
+      213: -6324335162599742646
+    second: leon_animations_27
+  - first:
+      213: -6685455298090369547
+    second: leon_animations_28
+  - first:
+      213: 2694123441726578920
+    second: leon_animations_29
+  - first:
+      213: 3727686619332763791
+    second: leon_animations_30
+  - first:
+      213: -6937567066989362877
+    second: leon_animations_31
+  - first:
+      213: 53747800280792891
+    second: leon_animations_32
+  - first:
+      213: 5995810163684089450
+    second: leon_animations_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: leon_animations_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 385
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b581801b8e29bf0800000000000000
+      internalID: -318936776547214456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 385
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec6e039fea04b270800000000000000
+      internalID: 8265243240212360429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 385
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73bdd3049b2c1820800000000000000
+      internalID: 2890232975585031037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_3
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 385
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bd44d41441c9870800000000000000
+      internalID: 8690843651620002598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_4
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 337
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4517969033ded800800000000000000
+      internalID: 639180402771563854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_5
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 337
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdab942f4bf73240800000000000000
+      internalID: 4771558647557500347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_6
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 337
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ef0aae3f4d42120800000000000000
+      internalID: 2388267846491766328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_7
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 337
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8687370f2ebd59300800000000000000
+      internalID: 258354321386862696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_8
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 289
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c92029598c9e2990800000000000000
+      internalID: -7408812223258154554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_9
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 289
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e355d60d9c4657a10800000000000000
+      internalID: 1906540835209303358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_10
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 289
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ebbbbd61d376480800000000000000
+      internalID: -8906082569716777389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_11
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 289
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c045c8f16796040800000000000000
+      internalID: 4641370768852388999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 241
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10837e8f831ee9960800000000000000
+      internalID: 7610768055113037825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_13
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 241
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd3f9ad29089cec0800000000000000
+      internalID: -3546161863356105281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_14
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 241
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d491a264bdf55f0800000000000000
+      internalID: -765652317229200098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_15
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 241
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fded4f5e66097e690800000000000000
+      internalID: -7572925476781105441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 193
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e219270a9b8ed60800000000000000
+      internalID: 7919784043499040332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_17
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 193
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f354dbbe68082b0800000000000000
+      internalID: -5584315190888546401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_18
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 193
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b331d084f4f1e28e0800000000000000
+      internalID: -1716399982609886405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_19
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 193
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39aeeac6e63917b0800000000000000
+      internalID: -5253107125475956421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_20
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 145
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a152b7dd5cd3a010800000000000000
+      internalID: 1199044221419540899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_21
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 145
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216f7bc343185ce80800000000000000
+      internalID: -8158973088554813934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_22
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 145
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76480a155f9097250800000000000000
+      internalID: 5942792132533191783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_23
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 145
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a5903f2c52fb340800000000000000
+      internalID: 4881662040324266516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 97
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90a6383eb2ffc000800000000000000
+      internalID: 58532218979917980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_25
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 97
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4e3a1de50e24280800000000000000
+      internalID: -9060432802467289905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_26
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 97
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ce525201811a730800000000000000
+      internalID: 4008511600958237792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 97
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43eab86da27b38a0800000000000000
+      internalID: -6324335162599742646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_28
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 49
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdf193d3dd7833a0800000000000000
+      internalID: -6685455298090369547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_29
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 49
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e06a250ff2736520800000000000000
+      internalID: 2694123441726578920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_30
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 49
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f806e4bea376bb330800000000000000
+      internalID: 3727686619332763791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_31
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34186a6628fc8bf90800000000000000
+      internalID: -6937567066989362877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_32
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ff13fe653feb000800000000000000
+      internalID: 53747800280792891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_animations_33
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e1113a395653350800000000000000
+      internalID: 5995810163684089450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      leon_animations_0: -318936776547214456
+      leon_animations_1: 8265243240212360429
+      leon_animations_10: -8906082569716777389
+      leon_animations_11: 4641370768852388999
+      leon_animations_12: 7610768055113037825
+      leon_animations_13: -3546161863356105281
+      leon_animations_14: -765652317229200098
+      leon_animations_15: -7572925476781105441
+      leon_animations_16: 7919784043499040332
+      leon_animations_17: -5584315190888546401
+      leon_animations_18: -1716399982609886405
+      leon_animations_19: -5253107125475956421
+      leon_animations_2: 2890232975585031037
+      leon_animations_20: 1199044221419540899
+      leon_animations_21: -8158973088554813934
+      leon_animations_22: 5942792132533191783
+      leon_animations_23: 4881662040324266516
+      leon_animations_24: 58532218979917980
+      leon_animations_25: -9060432802467289905
+      leon_animations_26: 4008511600958237792
+      leon_animations_27: -6324335162599742646
+      leon_animations_28: -6685455298090369547
+      leon_animations_29: 2694123441726578920
+      leon_animations_3: 8690843651620002598
+      leon_animations_30: 3727686619332763791
+      leon_animations_31: -6937567066989362877
+      leon_animations_32: 53747800280792891
+      leon_animations_33: 5995810163684089450
+      leon_animations_4: 639180402771563854
+      leon_animations_5: 4771558647557500347
+      leon_animations_6: 2388267846491766328
+      leon_animations_7: 258354321386862696
+      leon_animations_8: -7408812223258154554
+      leon_animations_9: 1906540835209303358
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

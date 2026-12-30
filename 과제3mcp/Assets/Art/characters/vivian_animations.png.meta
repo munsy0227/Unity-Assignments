@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: 4a88520bbdd7e895fac4a3b2e5555f7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9057450743890430562
+    second: vivian_animations_0
+  - first:
+      213: -182145547532868442
+    second: vivian_animations_1
+  - first:
+      213: -7613610962811728975
+    second: vivian_animations_2
+  - first:
+      213: 1355570468460661956
+    second: vivian_animations_3
+  - first:
+      213: 1459264938477192612
+    second: vivian_animations_4
+  - first:
+      213: -4893773434541309216
+    second: vivian_animations_5
+  - first:
+      213: 1790200458184532554
+    second: vivian_animations_6
+  - first:
+      213: -5719981987716867655
+    second: vivian_animations_7
+  - first:
+      213: 8768396732935794426
+    second: vivian_animations_8
+  - first:
+      213: 6571269517022594917
+    second: vivian_animations_9
+  - first:
+      213: -3811384443690016616
+    second: vivian_animations_10
+  - first:
+      213: -5152178338412166358
+    second: vivian_animations_11
+  - first:
+      213: -2166282632019021224
+    second: vivian_animations_12
+  - first:
+      213: 1105125643091216865
+    second: vivian_animations_13
+  - first:
+      213: 7052773848253021445
+    second: vivian_animations_14
+  - first:
+      213: 6173763641180815051
+    second: vivian_animations_15
+  - first:
+      213: 7498499596779796864
+    second: vivian_animations_16
+  - first:
+      213: -6339601610901995574
+    second: vivian_animations_17
+  - first:
+      213: -8120148636887625543
+    second: vivian_animations_18
+  - first:
+      213: -8211521055788879796
+    second: vivian_animations_19
+  - first:
+      213: 2534720828501426770
+    second: vivian_animations_20
+  - first:
+      213: -7051202580407117339
+    second: vivian_animations_21
+  - first:
+      213: 1453836129380625835
+    second: vivian_animations_22
+  - first:
+      213: -8149868341108996935
+    second: vivian_animations_23
+  - first:
+      213: -2300818360343269909
+    second: vivian_animations_24
+  - first:
+      213: -3930618109834252796
+    second: vivian_animations_25
+  - first:
+      213: 7462255631606154275
+    second: vivian_animations_26
+  - first:
+      213: 8063289061880280832
+    second: vivian_animations_27
+  - first:
+      213: 2713143963145802517
+    second: vivian_animations_28
+  - first:
+      213: 5628201701608137597
+    second: vivian_animations_29
+  - first:
+      213: -4772337382222735417
+    second: vivian_animations_30
+  - first:
+      213: -7380753558926859053
+    second: vivian_animations_31
+  - first:
+      213: 29478476378323866
+    second: vivian_animations_32
+  - first:
+      213: -4694593731517745882
+    second: vivian_animations_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vivian_animations_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 513
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9530df69887d4280800000000000000
+      internalID: -9057450743890430562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 513
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a462ede693e87df0800000000000000
+      internalID: -182145547532868442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 513
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb469ffa25075690800000000000000
+      internalID: -7613610962811728975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 513
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc8b90b824ffc210800000000000000
+      internalID: 1355570468460661956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_4
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 449
+        width: 39
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a58d13eab9504410800000000000000
+      internalID: 1459264938477192612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 449
+        width: 38
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e20ce65df2d51cb0800000000000000
+      internalID: -4893773434541309216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_6
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 449
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42a4d2f4d118d810800000000000000
+      internalID: 1790200458184532554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_7
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 449
+        width: 40
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9d08c10ba8e90b0800000000000000
+      internalID: -5719981987716867655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 385
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe65542f5a9fa970800000000000000
+      internalID: 8768396732935794426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_9
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 385
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5670c754fc6d13b50800000000000000
+      internalID: 6571269517022594917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_10
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 385
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8902863ca0e3b1bc0800000000000000
+      internalID: -3811384443690016616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_11
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 385
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a230b7f3919cf78b0800000000000000
+      internalID: -5152178338412166358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 321
+        width: 42
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85278637c61dfe1e0800000000000000
+      internalID: -2166282632019021224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_13
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 321
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e980accae1365f00800000000000000
+      internalID: 1105125643091216865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_14
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 321
+        width: 46
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d3942a27c70e160800000000000000
+      internalID: 7052773848253021445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_15
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 321
+        width: 43
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcefdc7525d9da550800000000000000
+      internalID: 6173763641180815051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 257
+        width: 40
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089387e87a5001860800000000000000
+      internalID: 7498499596779796864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 257
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf31bc6ce53508a0800000000000000
+      internalID: -6339601610901995574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 257
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0d0fe46df6f4f80800000000000000
+      internalID: -8120148636887625543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_19
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 257
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4030143b11da0e80800000000000000
+      internalID: -8211521055788879796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_20
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 193
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2528c9bf9232d2320800000000000000
+      internalID: 2534720828501426770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_21
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 193
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9148bac98152e90800000000000000
+      internalID: -7051202580407117339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_22
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 193
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad6c55c1401d2410800000000000000
+      internalID: 1453836129380625835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_23
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 193
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b40ff17ce9d5ee80800000000000000
+      internalID: -8149868341108996935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_24
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 129
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedea0b34e9d110e0800000000000000
+      internalID: -2300818360343269909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_25
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 129
+        width: 42
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40eac9787a3a379c0800000000000000
+      internalID: -3930618109834252796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_26
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 129
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3240b01d5f14f8760800000000000000
+      internalID: 7462255631606154275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_27
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 129
+        width: 39
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007baae3eae86ef60800000000000000
+      internalID: 8063289061880280832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_28
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 65
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5131dc34f0607a520800000000000000
+      internalID: 2713143963145802517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_29
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 65
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d732a9cc0a36b1e40800000000000000
+      internalID: 5628201701608137597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_30
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 65
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7db409f6045cdb0800000000000000
+      internalID: -4772337382222735417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_31
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4e6793ebb429990800000000000000
+      internalID: -7380753558926859053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_32
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bbc01a48ab86000800000000000000
+      internalID: 29478476378323866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vivian_animations_33
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625fb1ccfd379deb0800000000000000
+      internalID: -4694593731517745882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vivian_animations_0: -9057450743890430562
+      vivian_animations_1: -182145547532868442
+      vivian_animations_10: -3811384443690016616
+      vivian_animations_11: -5152178338412166358
+      vivian_animations_12: -2166282632019021224
+      vivian_animations_13: 1105125643091216865
+      vivian_animations_14: 7052773848253021445
+      vivian_animations_15: 6173763641180815051
+      vivian_animations_16: 7498499596779796864
+      vivian_animations_17: -6339601610901995574
+      vivian_animations_18: -8120148636887625543
+      vivian_animations_19: -8211521055788879796
+      vivian_animations_2: -7613610962811728975
+      vivian_animations_20: 2534720828501426770
+      vivian_animations_21: -7051202580407117339
+      vivian_animations_22: 1453836129380625835
+      vivian_animations_23: -8149868341108996935
+      vivian_animations_24: -2300818360343269909
+      vivian_animations_25: -3930618109834252796
+      vivian_animations_26: 7462255631606154275
+      vivian_animations_27: 8063289061880280832
+      vivian_animations_28: 2713143963145802517
+      vivian_animations_29: 5628201701608137597
+      vivian_animations_3: 1355570468460661956
+      vivian_animations_30: -4772337382222735417
+      vivian_animations_31: -7380753558926859053
+      vivian_animations_32: 29478476378323866
+      vivian_animations_33: -4694593731517745882
+      vivian_animations_4: 1459264938477192612
+      vivian_animations_5: -4893773434541309216
+      vivian_animations_6: 1790200458184532554
+      vivian_animations_7: -5719981987716867655
+      vivian_animations_8: 8768396732935794426
+      vivian_animations_9: 6571269517022594917
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
